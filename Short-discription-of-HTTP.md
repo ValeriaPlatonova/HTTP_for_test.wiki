@@ -81,7 +81,10 @@ _HTTP/Версия Код_Состояния Пояснение_, где:
 
 ## Ссылки
 [Статья](https://ru.wikipedia.org/wiki/HTTP) из Wikipedia – HTTP
+
 [Статья на Хабре](https://habr.com/ru/post/215117/) – Простым языком об HTTP
+
 [Спецификация HTTP 1.1](https://tools.ietf.org/html/rfc7231)
+
 [Обзор протокола HTTP](https://developer.mozilla.org/ru/docs/Web/HTTP/Overview)
 
